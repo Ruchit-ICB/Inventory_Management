@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-gray-950: #030712;
+  --color-gray-50: #f9fafb;
+}
+
+body {
+  background-color: var(--color-gray-950);
+  color: var(--color-gray-50);
+}
